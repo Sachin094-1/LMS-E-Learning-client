@@ -1,0 +1,16 @@
+export { default as HomeOutlined } from "@mui/icons-material/HomeOutlined";
+export { default as ArrowForwardIos } from "@mui/icons-material/ArrowForwardIos";
+export { default as ArrowBackIos } from "@mui/icons-material/ArrowBackIos";
+export { default as PeopleOutlined } from "@mui/icons-material/PeopleOutlined";
+export { default as ReceiptOutlined } from "@mui/icons-material/ReceiptOutlined";
+export { default as BarChartOutlined } from "@mui/icons-material/BarChartOutlined";
+export { default as MapOutlined } from "@mui/icons-material/MapOutlined";
+export { default as GroupsIcon } from "@mui/icons-material/Groups";
+export { default as OndemandVideoOutlined } from "@mui/icons-material/OndemandVideo";
+export { default as VideoCallOutlined } from "@mui/icons-material/VideoCall";
+export { default as WebOutlined } from "@mui/icons-material/Web";
+export { default as QuizOutlined } from "@mui/icons-material/Quiz";
+export { default as WysiwygOutlined } from "@mui/icons-material/Wysiwyg";
+export { default as ManageHistoryOutlined } from "@mui/icons-material/ManageHistory";
+export { default as SettingsOutlined } from "@mui/icons-material/Settings";
+export { default as ExitToAppOutlined } from "@mui/icons-material/ExitToApp";
